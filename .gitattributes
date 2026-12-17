@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Keep the exact bytes of the file accepted by AGX (mixed line endings).
+/poker.js -text
